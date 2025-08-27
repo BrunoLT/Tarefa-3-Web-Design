@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <!-- Define a linguagem para português brasileiro -->
+<head>
+    <meta charset="UTF-8">
+    <!-- Define o conjunto de caracteres para UTF-8, para suportar acentuação -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configura a página para se adaptar a diferentes tamanhos de tela (responsividade) -->
+    <title>O bloco</title>
+    <style>
+        /* Início do bloco de estilos CSS internos */
+        .center{
+            /* Classe para centralizar texto */
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Corpo do documento, onde fica todo o conteúdo visível -->
+    <header>
+        <!-- Cabeçalho principal da página -->
+        <h1 align="center">Título principal (H1) - centralizado</h1>
+        <h2 align="left">Subtítulo (H2) - alinhado à esquerda</h2>
+        <h3 align="right">Seção 3 (H3) - alinhado à direita</h3>
+        <h4>Subseção (H4)</h4>
+        <h5>Detalhe (H5)</h5> 
+        <h6>Nota (H6)</h6>
+    </header>
+    <nav>
+        <!-- Seção de navegação principal -->
+        <p>
+            <a href="#posts">Posts</a> |
+            <a href="#lateral">Lateral</a> |
+            <a href="#rodape">Rodape</a>
+        </p>
+    </nav>
+    <section id="posts">
+        <!-- Seção principal para os artigos do blog -->
+        <article class="post">
+            <header>
+                <!-- Cabeçalho do artigo -->
+                <h2>Meu Blog - Primeiro Post</h2>
+            </header>
+            <p>
+                <!-- Parágrafo com diferentes formatações de texto -->
+                Esse é um parágrafo com <strong>negrito</strong>, <em>itálico</em>, 
+                <span style="text-decoration: underline;">sublinhado</span>, <span style="text-decoration: line-through;">riscado</span>,
+                além de exemplos de <sub>subscrito</sub> e <sup>sobrescrito</sup>
+            </p>
+            <p style="color: blue; font-size: 1.2em;">
+                <!-- Parágrafo com estilo CSS aplicado diretamente na tag (inline) -->
+                Exemplo de texto estilizado (substituindo a tag &lt;font&gt; obsoleta)
+            </p>
+            <div class="center">Este texto está centralizado (substituindo &lt;center&gt;)</div>
+            <p style="text-align: justify;">
+                Parágrafo justificado para demonstrar alinhamento.<br>
+                Esta é a linha seguinte após o &lt;br/&gt;.
+                <!-- &lt e &gt para exibir os caractéres < e > -->
+            </p>
+        </article>
+    </section>
+    <aside id="lateral">
+        <!-- Conteúdo secundário, como uma barra lateral -->
+        <h3>Conteúdo Relacionado</h3>
+        <p>Links, anúncios, ou notas que não fazem parte do fluxo principal do artigo.</p>
+    </aside>
+    <footer id="rodape">
+        <!-- Rodapé da página -->
+        <p style="text-align: center;">© 2025 – Exemplo didático de HTML da Aula 03</p>
+    </footer>
+</body>
+</html>
